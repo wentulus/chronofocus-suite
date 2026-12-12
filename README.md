@@ -40,9 +40,8 @@
 
 ## 支持作者
 
-如果天枢时钟对你有帮助，欢迎在 GitHub 上 ⭐ Star 项目，或扫码请作者喝杯咖啡 ☕，你的支持是持续更新的最大动力。
+如果天枢时钟对你有帮助，可以请作者喝杯咖啡 ☕，你的支持是持续更新的最大动力。
 
-- **GitHub 仓库**：<https://github.com/wentulus/chronofocus-suite>
 
 <p align="center">
   <img src="app/src/main/res/drawable/about_reward_wechat.png" width="220" alt="微信收款码" />
@@ -52,6 +51,4 @@
 
 <p align="center">微信 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 支付宝</p>
 
-## 许可证
 
-本项目基于原 AI Studio 模板继续开发，欢迎学习与二次创作。
