@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">天枢时钟</string>
+    <string name="nav_dashboard">看板</string>
+    <string name="nav_alarm">闹钟</string>
+    <string name="nav_schedule">日程</string>
+    <string name="nav_focus">专注</string>
+    <string name="nav_tools">工具</string>
+    <string name="channel_alarm_name">闹钟与日程强提醒</string>
+    <string name="channel_alarm_desc">用于闹钟、日程响铃提醒、语音播报及锁屏界面</string>
+    <string name="channel_normal_name">普通定时与报时提醒</string>
+    <string name="channel_normal_desc">用于定点报时、间隔提醒、周期计划与倒计时通知</string>
+    <string name="channel_timer_name">番茄钟与后台计时</string>
+    <string name="channel_timer_desc">用于在锁屏与后台保持番茄钟与计时服务稳定运行</string>
+</resources>

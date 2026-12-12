@@ -1,0 +1,6 @@
+{
+  "name": "天枢时钟",
+  "description": "集精确时钟、中国农历日历、语音闹钟、秒表、多音效节拍器、定时循环任务与番茄钟专注分析报告于一体的时钟应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
